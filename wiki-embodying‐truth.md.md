@@ -9,7 +9,7 @@ In a world full of “personal brands,” very few people are fully "personal" o
 To speak your truth with Expressive Intelligence means:
 
 - You speak what you believe, think, and feel, not what will perform best or get you approval.
-- You have the intelligence to know how to speak your truth without getting resistance or defensiveness. It doesn not mean you necessarily get agreement or approval, but you might. 
+- You have the intelligence to know how to speak your truth without getting resistance or defensiveness. It does not mean you necessarily get agreement or approval, but you might. 
 - You trust your presence, even when it disrupts the status quo.
 
 ## How E-IQ Supports This
