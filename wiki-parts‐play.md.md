@@ -26,3 +26,4 @@ Most communicators over-identify with one “safe” persona: the Expert, the Di
 
 That’s the mantra. Every part of you has value. When you bring them to the table, your audience meets a fully integrated human not a communication strategy.
 
+↩ Return to the [Expressive Intelligence Repo](https://github.com/MarlaPress/expressive-intelligence)
